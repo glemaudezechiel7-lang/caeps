@@ -1,0 +1,186 @@
+/* Style global */
+
+
+
+
+
+/* Empêcher le scroll horizontal */
+html, body {
+  overflow-x: hidden;
+ 
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Couleur verte au survol */
+/* Style au survol */
+.navbar-nav .nav-link:hover {
+  background-color:#218833;   /* vert */
+  color: #fff !important;      /* texte blanc */
+  border-radius: 5px;
+  transition: 0.3s ease;
+  padding: 0px;
+}
+
+/* Style actif (page courante) */
+.navbar-nav .nav-link.active {
+  background-color: #218833;   /* vert permanent */
+  color: #fff !important;
+  border-radius: 5px;
+  padding: 0%;
+}
+
+#maj{
+  margin-left: 20px;
+}
+
+.c{
+
+  margin-top: 100px;
+
+}
+
+/* Contenu principal */
+main {
+  flex: 1;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+  padding: 20px 40px;
+  max-width: 1200px;
+  
+  margin-top: 80px; /* Compense la hauteur du header fixé */
+}
+
+/* Titres */
+main h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+main h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+   background: linear-gradient(135deg, #218838, #abb4ae) !important;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+
+
+/* Conteneur du panier */
+.panier-container {
+  text-align: center;          /* centre le contenu */
+  margin-top: 50px;
+  animation: fadeInUp 1s ease; /* animation d'apparition */
+}
+
+/* Titre */
+.panier-container h1 {
+  background: linear-gradient(135deg, #218838, #abb4ae); /* fond dégradé vert */
+  color: white;
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 15px;          /* coins arrondis */
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Bouton retour */
+.panier-container .btn {
+   background: linear-gradient(135deg, #218838, #abb4ae);
+  color: white;
+  border-radius: 30px;          /* bouton arrondi */
+  padding: 10px 20px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.panier-container .btn:hover {
+  background-color: #28a745;
+  transform: scale(1.1);        /* effet zoom au survol */
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Uniformiser la taille des cartes */
+.card {
+  height: 100%;              /* occupe toute la hauteur disponible */
+  display: flex;             /* permet d'utiliser flexbox */
+  flex-direction: column;    /* contenu vertical */
+  justify-content: space-between; /* espace équilibré entre image et texte */
+}
+
+/* Uniformiser la taille des images */
+.card-img-top {
+  width: 100%;
+  height: 200px;             /* fixe une hauteur identique pour toutes les images */
+  object-fit: cover;         /* recadre sans déformer */
+}
+
+.card button{
+  background-color: #218838 ;
+  
+
+
+}
+
+
+
+/* Style général du tableau */
+.table {
+  font-size: 1rem; /* taille normale sur grand écran */
+}
+
+/* ✅ Adaptation sur petit écran */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.8rem;        /* réduire la taille du texte */
+  }
+
+  .table th, .table td {
+    padding: 6px;             /* réduire les marges internes */
+  }
+
+  h3 {
+    font-size: 1rem;          /* réduire le titre "Grand Total" */
+  }
+
+  .btn {
+    font-size: 0.8rem;        /* boutons plus petits */
+    padding: 6px 10px;
+  }
+
+  /* ✅ Rendre le tableau scrollable horizontalement */
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+
+.card-item {
+  display: none; /* cacher tous les produits par défaut */
+}
+.card-item.visible {
+  display: block; /* afficher seulement ceux marqués visible */
+}
+
+
